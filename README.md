@@ -1,1 +1,2 @@
-# qg1
+# QG
+have fun to hacking ur counsol
